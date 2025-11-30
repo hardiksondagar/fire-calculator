@@ -6,12 +6,12 @@ import { ResultsPanel } from './components/ResultsPanel';
 import { TooltipProvider } from './components/ui/tooltip';
 
 const defaultInputs: UserInputs = {
-  currentAge: 33,
+  currentAge: 28,
   lifeExpectancy: 85,
-  currentCorpus: 20000000, // ₹2 Cr
-  annualIncome: 8000000, // ₹80 L
-  monthlyExpense: 100000, // ₹1 L
-  roi: 9,
+  currentCorpus: 1000000, // ₹10 L
+  annualIncome: 1500000, // ₹15 L
+  monthlyExpense: 50000, // ₹50 K
+  roi: 12,
   generalInflation: 6,
 };
 
